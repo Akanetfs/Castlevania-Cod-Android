@@ -30,6 +30,18 @@ Game information
 
 - You can display both the FPS and resolution within the game itself to monitor performance.
 
+Early Boss Rush
+
+- You can now access the boss rush option right from the start; you just need to reach the first teleporter.
+
+New Game+ 
+
+- Now, when finishing a game and starting a new one (regardless of whether it’s in normal mode or @CRAZY mode), you will be able to begin with all the items and Innocent Devils from your previous playthrough.
+
+Moai Item
+
+- The Moai item—which previously existed only in the PS2 version—has been restored, making it fully accessible; it can now be purchased or sold at Julia’s shop.
+
 ## Install the following tools:
 
 - Visual Studio 2022 with **Desktop development with C++**.
